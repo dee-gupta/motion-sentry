@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Node/React (Frontend)
+node_modules/
+dist/
+.env
+
+# Python (Backend)
+__pycache__/
+venv/
+*.pyc
+
